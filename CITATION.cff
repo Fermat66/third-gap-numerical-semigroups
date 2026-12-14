@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below, together with the paper."
+title: 'Code and data for "Beyond quasi-ordinarization: swapping the multiplicity for a large gap"'
+type: software
+authors:
+  - family-names: Serradilla-Merinero
+    given-names: José Miguel
+    affiliation: "Escuela Superior de Ingeniería y Tecnología (ESIT), Universidad Internacional de La Rioja (UNIR), Logroño, Spain"
+    email: josemiguel.serradilla@unir.net
+    # orcid: "https://orcid.org/0000-0000-0000-0000"   # TO FILL IN (optional)
+version: 1.0.0
+date-released: "2026-12-15"   # TO FILL IN: date of the GitHub release
+doi: 10.5281/zenodo.XXXXXXX   # TO FILL IN: DOI given by Zenodo
+repository-code: "https://github.com/USER/tercer-gap"   # TO FILL IN: GitHub user
+license: MIT
+abstract: >-
+  Programs (GAP, Python and C) and data that check, by exhaustive computation
+  over all numerical semigroups up to a given genus, the results of the paper
+  "Beyond quasi-ordinarization: swapping the multiplicity for a large gap",
+  on the transforms T_k(S) = (S minus {m}) union {F_k}, where m is the
+  multiplicity and F_k the k-th largest gap of the numerical semigroup S.
+  The code was written with the assistance of Claude (Anthropic).
+keywords:
+  - numerical semigroup
+  - genus
+  - gaps
+  - ordinarization transform
+  - quasi-ordinarization transform
+  - Kunz coordinates
