@@ -11,7 +11,7 @@ authors:
 version: 1.0.0
 date-released: "2026-12-15"   # TO FILL IN: date of the GitHub release
 doi: 10.5281/zenodo.XXXXXXX   # TO FILL IN: DOI given by Zenodo
-repository-code: "https://github.com/USER/tercer-gap"   # TO FILL IN: GitHub user
+repository-code: "https://github.com/Fermat66/tercer-gap"   # TO FILL IN: GitHub user
 license: MIT
 abstract: >-
   Programs (GAP, Python and C) and data that check, by exhaustive computation
