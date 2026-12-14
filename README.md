@@ -16,7 +16,10 @@ the paper (Remarks 6.5 and 7.3, and Table 1).
 Every result of the paper is proved in the text. The computations are an
 independent check and the source of the numerical data.
 
-Archived version: [doi:10.5281/zenodo.XXXXXXX](https://doi.org/10.5281/zenodo.XXXXXXX)
+Repository: https://github.com/Fermat66/third-gap-numerical-semigroups
+
+Archived at Zenodo: version 1.0.0, [doi:10.5281/zenodo.25208772](https://doi.org/10.5281/zenodo.25208772)
+(all versions: [doi:10.5281/zenodo.25208771](https://doi.org/10.5281/zenodo.25208771)).
 
 ## Contents
 
@@ -218,7 +221,7 @@ on GitHub):
 
 > José Miguel Serradilla-Merinero (2026). *Code and data for "Beyond
 > quasi-ordinarization: swapping the multiplicity for a large gap"*
-> (version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
+> (version 1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25208772
 
 ## Contact
 
